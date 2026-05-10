@@ -1,0 +1,29 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Gallery</title>
+    <script src="https://cdn.tailwindcss.com"></script>
+</head>
+<body class="min-h-screen flex flex-col bg-[#FF8C00]">
+    <header class="flex flex-col sm:flex-row justify-between items-center bg-[#FFA333] px-4 py-2 gap-2">
+        <img src="logo.png" alt="Logo" class="size-16">
+        <nav class="flex flex-wrap justify-center gap-4 sm:pr-4">
+            <a href="index.html" class="font-medium">HOME</a>
+            <a href="hobby.html" class="font-medium">HOBBY</a>
+            <a href="gallery.html" class="font-medium">GALLERY</a>
+        </nav>
+    </header>
+    <main class="flex flex-col flex-1 px-4 py-6">
+        <p class="text-center font-medium text-lg pb-6">"There's no need to build a labyrinth when the entire universe is one."</p>
+        <div class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-3 gap-6 place-items-center">
+            <img src="image 1.png" alt="A pixel art illustration of the Command Block Staff (Animation vs. Minecraft)." class="preview h-[50vh] sm:h-[75vh] lg:h-screen object-contain" data-preview="command">
+            <img src="image 2.jpeg" alt="A pencil drawing of Dante (Limbus Company)." class="preview h-[50vh] sm:h-[75vh] lg:h-screen object-contain" data-preview="dante">
+            <img src="image 3.png" alt="A sprite of Dipper Pines (Gravity Falls)." class="preview h-[50vh] sm:h-[75vh] lg:h-screen object-contain" data-preview="dipper">
+        </div>
+    </main>
+    <div id="preview-box" class="hidden fixed bg-white p-4 rounded-lg shadow-xl max-w-xs z-10"></div>
+    <script src="script.js"></script>
+</body>
+</html>

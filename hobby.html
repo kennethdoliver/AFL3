@@ -1,0 +1,42 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Hobby</title>
+    <script src="https://cdn.tailwindcss.com"></script>
+</head>
+<body class="min-h-screen flex flex-col bg-[#FF8C00]">
+    <header class="flex flex-col sm:flex-row justify-between items-center bg-[#FFA333] px-4 py-2 gap-2">
+        <img src="logo.png" alt="Logo" class="size-16">
+        <nav class="flex flex-wrap justify-center gap-4 sm:pr-4">
+            <a href="index.html" class="font-medium">HOME</a>
+            <a href="hobby.html" class="font-medium">HOBBY</a>
+            <a href="gallery.html" class="font-medium">GALLERY</a>
+        </nav>
+    </header>
+    <main class="flex flex-col flex-1">
+        <div class="flex flex-col md:flex-row items-center gap-6 px-6 py-8 bg-[#FF8C00]">
+            <h1 class="font-bold text-2xl md:w-1/4 text-center">WRITING</h1>
+            <p class="md:w-3/4">An excerpt from <span class="preview text-[#800000] underline cursor-pointer" data-preview="twilight">"Twilight of the Old West"</span>:<br>
+                <br>"Lydia!" an old king shouts amidst the roaring flame. He wanders the halls of his palace, looking for his wife and two sons. As he continues walking, an assailant in black attacks him with a sword as the king retaliates with his own blade. The two clash for a minute or so, ending with the piercing of the assailant's heart. The king pushes the corpse off his sword and turns to look for his family, finding them within the boys' bedroom.
+            </p>
+        </div>
+        <div class="flex flex-col md:flex-row items-center gap-6 px-6 py-8 bg-[#CC7000]">
+            <h1 class="font-bold text-2xl md:w-1/4 text-center">POETRY</h1>
+            <p class="md:w-3/4 text-center"><span class="preview text-[#FFB7C5] underline cursor-pointer" data-preview="sakura">Bunga Sakura</span><br>
+                <br>Hidup ini bagaikan bunga sakura
+                <br>Awalnya hanya ada kebahagiaan
+                <br>Masuklah suatu kegelapan dari luar
+                <br>Lalu pengkhianatan, lalu sakit hati
+                <br>Bertambah kuatlah manusia, dan bertambah bijak
+                <br>Datanglah kedewasaan dan lanjut umur
+                <br>Hidup ini bagaikan bunga sakura
+                <br>Muncul dan menarik perhatian, lalu berguguran di tanah
+            </p>
+        </div>
+    </main>
+    <div id="preview-box" class="hidden fixed bg-white p-4 rounded-lg shadow-xl max-w-xs z-10"></div>
+    <script src="script.js"></script>
+</body>
+</html>
